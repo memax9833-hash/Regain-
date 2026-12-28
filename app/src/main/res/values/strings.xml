@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Regain Focus</string>
+    <string name="accessibility_service_label">Regain App &amp; Shorts Blocker</string>
+    <string name="accessibility_service_description">Detects distracting apps and short-form video feeds to help you stay focused.</string>
+    <string name="device_admin_label">Regain Strict Mode Protection</string>
+    <string name="device_admin_description">Prevents uninstalling the app while an active focus session is running.</string>
+</resources>
