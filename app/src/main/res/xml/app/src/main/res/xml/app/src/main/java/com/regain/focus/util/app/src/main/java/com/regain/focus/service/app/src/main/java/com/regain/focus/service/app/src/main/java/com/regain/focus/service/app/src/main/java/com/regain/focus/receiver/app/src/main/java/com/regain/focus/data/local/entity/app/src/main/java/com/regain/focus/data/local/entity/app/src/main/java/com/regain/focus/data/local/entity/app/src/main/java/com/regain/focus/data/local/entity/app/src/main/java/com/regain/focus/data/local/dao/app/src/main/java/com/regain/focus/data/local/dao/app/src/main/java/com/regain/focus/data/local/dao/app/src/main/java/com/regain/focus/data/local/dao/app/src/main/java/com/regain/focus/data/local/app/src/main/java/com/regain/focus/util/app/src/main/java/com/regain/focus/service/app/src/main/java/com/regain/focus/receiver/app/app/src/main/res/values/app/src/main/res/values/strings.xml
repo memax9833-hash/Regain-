@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Regain Focus</string>
+    <string name="accessibility_service_label">Regain Focus Blocker</string>
+    <string name="accessibility_service_description">Monitors foreground apps to enforce daily time limits, scheduled detox blocks, Strict Mode Settings protection, and short-form video feed blocking (YouTube Shorts, Instagram Reels, Snapchat Spotlight).</string>
+    <string name="device_admin_label">Regain Focus Guard</string>
+    <string name="device_admin_description">Prevents uninstalling Regain Focus during active focus sessions and Strict Mode schedules.</string>
+</resources>
