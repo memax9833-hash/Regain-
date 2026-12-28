@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="regain_bg_dark">#FF080C15</color>
+    <color name="regain_surface_dark">#FF111827</color>
+    <color name="regain_indigo">#FF6366F1</color>
+    <color name="regain_emerald">#FF10B981</color>
+    <color name="ic_launcher_bg">#FF0B1020</color>
+</resources>
