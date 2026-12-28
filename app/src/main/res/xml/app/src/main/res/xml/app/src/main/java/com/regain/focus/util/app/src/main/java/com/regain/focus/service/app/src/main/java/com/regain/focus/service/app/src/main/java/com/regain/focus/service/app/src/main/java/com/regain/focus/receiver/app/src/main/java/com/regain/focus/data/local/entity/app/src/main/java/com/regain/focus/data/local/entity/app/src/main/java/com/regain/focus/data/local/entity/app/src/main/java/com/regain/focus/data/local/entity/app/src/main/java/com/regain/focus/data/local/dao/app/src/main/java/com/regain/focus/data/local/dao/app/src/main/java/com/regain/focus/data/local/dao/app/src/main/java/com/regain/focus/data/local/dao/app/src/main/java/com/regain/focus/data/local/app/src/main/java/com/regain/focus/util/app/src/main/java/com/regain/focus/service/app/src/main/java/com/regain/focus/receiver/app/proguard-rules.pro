@@ -1,0 +1,3 @@
+-keep class com.regain.focus.data.local.entity.** { *; }
+-keep class * extends androidx.room.RoomDatabase { *; }
+-dontwarn androidx.room.**
